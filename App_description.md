@@ -5,4 +5,3 @@ Backend server is hosted on AWS, please refer to my Node.js server repository.
 A list of API used in this development of application: Tiingo, NewsAPI, HighChart.
 
 Project completed on Dec.04.2020 by Tim Zhang.
-
