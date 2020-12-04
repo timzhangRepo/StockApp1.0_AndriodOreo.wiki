@@ -9,3 +9,5 @@ Project completed on Dec.04.2020 by Tim Zhang.
 <img src="https://github.com/timzhangRepo/StockApp_AndriodOreo/blob/master/Screenshot_1607105962.png" data-canonical-src="https://github.com/timzhangRepo/StockApp_AndriodOreo/blob/master/Screenshot_1607105962.png" width="200" height="400" />
 
 <img src="https://github.com/timzhangRepo/StockApp_AndriodOreo/blob/master/Screenshot_1607106057.png" data-canonical-src="https://github.com/timzhangRepo/StockApp_AndriodOreo/blob/master/Screenshot_1607106057.png" width="200" height="400" />
+
+<img src="https://github.com/timzhangRepo/StockApp_AndriodOreo/blob/master/Screenshot_1607106064.png" data-canonical-src="https://github.com/timzhangRepo/StockApp_AndriodOreo/blob/master/Screenshot_1607106064.png" width="200" height="400" />
